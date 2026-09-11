@@ -11,7 +11,7 @@ redirect_from:
 
 - **Ph.D.** in Computer Science  
   **University of Virginia**  
-  *August 2026 – Present*  
+  *2027 –*  
   - Supervisor: [Prof. Shangtong Zhang](https://shangtongzhang.github.io/){:target="_blank"}
 
 - **Master of Arts** in Statistics  
