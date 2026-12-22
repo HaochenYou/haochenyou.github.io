@@ -14,4 +14,6 @@ Before joining UVA, I earned a Bachelor's degree in Mathematics and Applied Math
 News
 ------
 
-- I will join UVA as a Ph.D. student in Computer Science in 2027!
+- 2026/12: One paper is accepted by AAMAS 2027 Main Proceedings!
+
+- I will join UVA as a Ph.D. student in Computer Science!
