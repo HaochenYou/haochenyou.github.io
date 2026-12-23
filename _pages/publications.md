@@ -10,6 +10,9 @@ author_profile: true
 
 ## Conference Papers
 
+- [AAMAS 2027] [Memory Exposure as Causal Control: From Context Value to Learnability in LLM Agents]  
+  **Haochen You**<sup>*</sup><sup>†</sup>, Hongyang He<sup>*</sup>, Victor Sanchez
+
 - [ACL 2026 Findings] [EvoHyper: Evolving Hypergraph Topologies for Unified Collaboration in Multi-Agent Communication](https://aclanthology.org/2026.findings-acl.1258/){:target="_blank"}  
   Heng Zhang, Yihao Zhong, Lubin Gan, Zhihe Chen, Jiajun Wu, Yuling Shi, Xiaodong Gu, Hao Zhang, **Haochen You**, and Jin Huang
 
